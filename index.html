@@ -29,6 +29,7 @@
     const XCircle = ({ size = 24, className = "" }) => <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>;
     const DownloadIcon = ({ size = 24, className = "" }) => <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>;
     const CopyIcon = ({ size = 24, className = "" }) => <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>;
+    const XIcon = ({ size = 24, className = "" }) => <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>;
 
     function App() {
       const [isOptimized, setIsOptimized] = useState(false);
@@ -100,6 +101,13 @@
       );
 
       const Highlight = ({ condition, isFixed, label, description, children, block = false, hideFixedBorder = false, position = 'inline' }) => {
+        const [isDismissed, setIsDismissed] = useState(false);
+
+        // Reseta o estado de fechado quando muda a aba (Perfil Atual / Com Dicas)
+        useEffect(() => {
+          setIsDismissed(false);
+        }, [isFixed]);
+
         if (!condition) return <>{children}</>;
 
         const baseStyles = block ? 'block w-full' : 'inline-block';
@@ -109,18 +117,19 @@
         
         const warningStyles = 'border-orange-300 bg-orange-50/40';
         const isOverlay = position.startsWith('overlay');
+        const showBalloon = description && !isDismissed;
 
         return (
-          <div className={`relative ${baseStyles} ${isOverlay ? '' : 'mb-3'}`}>
+          <div className={`relative ${baseStyles} ${isOverlay ? '' : (showBalloon ? 'mb-3' : '')}`}>
             <div className={`
               ${baseStyles} 
-              border-2 border-dashed rounded-xl p-1 -m-1 transition-all duration-700 ease-in-out
-              ${isFixed ? fixedStyles : warningStyles}
+              transition-all duration-700 ease-in-out
+              ${!isDismissed ? `border-2 border-dashed rounded-xl p-1 -m-1 ${isFixed ? fixedStyles : warningStyles}` : ''}
             `}>
               {children}
             </div>
             
-            {description && (
+            {showBalloon && (
               <div className={`
                 ${isOverlay ? 'absolute z-40 shadow-xl backdrop-blur-md' : 'relative mt-3 shadow-md hover:shadow-lg'}
                 ${position === 'overlay-top-left' ? 'top-2 left-2 sm:top-4 sm:left-4 w-[calc(100%-50px)] sm:w-auto sm:max-w-xs' : ''}
@@ -129,13 +138,21 @@
                 ${isFixed ? 'bg-gradient-to-br from-green-50 to-emerald-50/90 border-green-200 text-green-900' : 'bg-gradient-to-br from-[#FFF9F2] to-orange-50/90 border-orange-200 text-orange-900'}
               `}>
                 
+                <button 
+                  onClick={(e) => { e.preventDefault(); e.stopPropagation(); setIsDismissed(true); }}
+                  className={`absolute top-2 right-2 p-1.5 rounded-full hover:bg-black/5 transition-colors z-50 ${isFixed ? 'text-green-700/50 hover:text-green-800' : 'text-orange-700/50 hover:text-orange-800'}`}
+                  title="Fechar dica"
+                >
+                  <XIcon size={14} />
+                </button>
+
                 {!isOverlay && (
                   <div className={`absolute -top-2 left-6 w-4 h-4 rotate-45 border-l border-t
                     ${isFixed ? 'bg-green-50 border-green-200' : 'bg-[#FFF9F2] border-orange-200'}
                   `}></div>
                 )}
 
-                <div className="relative z-10 flex items-start gap-2.5">
+                <div className="relative z-10 flex items-start gap-2.5 pr-6">
                   <div className="mt-0.5 shrink-0">
                     {isFixed ? <CheckCircle2 size={18} className="text-green-600" /> : <Info size={18} className="text-orange-500" />}
                   </div>

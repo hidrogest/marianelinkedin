@@ -275,7 +275,7 @@
                   <p className="leading-relaxed">
                     {isOptimized 
                       ? 'As informações agora destacam melhor sua organização e controle financeiro. Use os botões azuis de "Copiar" que apareceram ao lado dos textos para colar as informações no seu LinkedIn.' 
-                      : 'Notamos que seu perfil tem muito potencial! Sugerimos alguns ajustes nos textos para valorizar mais sua experiência administrativa.'}
+                      : 'Notamos que seu perfil tem muito potencial! Sugerimos alguns ajustes nos textos para valorizar mais sua experiência analítica e administrativa.'}
                   </p>
                 </div>
 
@@ -387,13 +387,13 @@
                           condition={!isOptimized || isOptimized} 
                           isFixed={isOptimized} 
                           label={isOptimized ? "Título Valorizado" : "Dica para o Título"}
-                          description={isOptimized ? "Adicionamos as áreas que você domina (Controle, Análise). Isso valoriza muito seu passe no mercado!" : "O termo 'Assistente Administrativo' é bom, mas você pode aproveitar o espaço para colocar suas habilidades, como 'Análise de Dados' e 'Faturamento'."}
+                          description={isOptimized ? "Adicionamos as áreas que você domina (Controle, Análise). Isso valoriza muito seu passe no mercado!" : "O cargo de 'Analista Administrativa' é ótimo, mas você pode aproveitar o espaço para colocar suas habilidades, como 'Análise de Dados' e 'Faturamento'."}
                           block
                         >
                           <span className={`block transition-all ${isOptimized ? 'font-medium text-gray-800' : ''}`}>
                             {isOptimized 
                               ? "Gestão Administrativa e Financeira | Backoffice Estratégico | Análise de Dados | Controle Operacional | Faturamento" 
-                              : "Assistente Administrativo"}
+                              : "Analista Administrativa"}
                           </span>
                         </Highlight>
                       </div>
@@ -451,7 +451,7 @@
                     
                     <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
                       <div>
-                        <h3 className="text-[16px] sm:text-[17px] font-bold text-gray-900">Assistente Administrativo</h3>
+                        <h3 className="text-[16px] sm:text-[17px] font-bold text-gray-900">Analista Administrativa</h3>
                         <div className="text-[14px] sm:text-[15px] text-gray-900 font-medium mt-0.5">Hidrogest Engenharia e Consultoria</div>
                       </div>
                       {isOptimized && <CopyInlineButton text={copyTexts.experienciaHidrogest} />}

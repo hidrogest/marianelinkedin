@@ -81,14 +81,12 @@
       };
 
       const copyTexts = {
-        titulo: "Gestão Administrativa e Financeira | Backoffice Estratégico | Análise de Dados | Controle Operacional | Faturamento",
-        sobre: "Profissional com sólida atuação nas áreas administrativa e financeira, com foco em otimização de rotinas de backoffice, controle de contas a pagar/receber e análise de dados.\n\nAtualmente, integro a equipe da Hidrogest Engenharia, garantindo o suporte necessário para o funcionamento eficiente e a conformidade das operações da empresa.\n\nAo longo da minha carreira, desenvolvi forte capacidade de organização, liderança e resolução de problemas. Atuei como Gerente de Loja e no setor de E-commerce, onde gerenciei equipes, controlei estoques e estruturei rotinas de faturamento. Minha passagem pelo setor público (DNIT) me trouxe rigor analítico com processos, planilhas e compliance administrativo.\n\nPara aprimorar continuamente a visão de negócios, estou em fase de especialização em Administração de Empresas. Essa nova etapa acadêmica, somada à minha graduação em Gestão da Segurança Pública, consolida minha capacidade de planejamento estratégico, compliance e mitigação de riscos operacionais.",
-        experienciaHidrogest: "Atuação direta no administrativo e financeiro, coordenando rotinas de contas a pagar e receber, análise de dados e suporte operacional.\n• Apoio na organização de documentações empresariais e controle de fluxo.\n• Garantia de máxima eficiência do backoffice e suporte direto à diretoria técnica.",
+        titulo: "Analista Administrativa em Segurança do Trabalho | Gestão de SST | Controle Operacional | Compliance e Segurança Pública",
+        sobre: "Profissional focada na área de Saúde e Segurança do Trabalho (SST), aliando forte background administrativo à gestão de riscos, processos e conformidade corporativa.\n\nAtualmente, atuo como Analista Administrativa de Segurança do Trabalho na Hidrogest Engenharia, garantindo o suporte necessário para as rotinas de segurança, controle documental e compliance estratégico das operações da empresa.\n\nMinha trajetória acadêmica e profissional reflete meu compromisso com a área de segurança organizacional: sou graduada em Gestão da Segurança Pública, possuo Pós-graduação em Saúde e Segurança do Trabalho e, para aprimorar ainda mais minha visão executiva, estou cursando especialização em Gestão de Segurança no Trabalho.\n\nAo longo da minha carreira – com passagens pelo setor público (DNIT) e gestão comercial – desenvolvi forte capacidade de organização, análise de dados e resolução de problemas estruturais. Hoje, aplico essa base sólida para assegurar que as normas operacionais e de segurança sejam cumpridas com a máxima eficiência, integrando o cuidado com as pessoas e o rigor administrativo.",
+        experienciaHidrogest: "Atuação como Analista Administrativa de Segurança do Trabalho, unindo suporte operacional à gestão de SST da empresa.\n• Controle de documentações, conformidade (compliance) e rotinas administrativas focadas no setor de segurança e saúde ocupacional.\n• Suporte estratégico direto às equipes de campo e engenharia, garantindo o cumprimento de normas de segurança de forma analítica e gerencial.",
         experienciaSak: "Gerenciamento integral das rotinas da loja, liderança da equipe de vendas e controle rigoroso de estoque e caixa.\n• Estruturação do faturamento no setor de E-commerce.\n• Gestão de dados de clientes e otimização da logística de envios.",
         experienciaDnit: "Apoio técnico e administrativo a processos licitatórios, gestão minuciosa de arquivos e controle de planilhas de dados.\n• Atendimento corporativo a fornecedores.\n• Garantia de conformidade e agilidade nos trâmites documentais do setor público."
       };
-
-      const competencias = `Análise de Dados\nAnálise Financeira\nContas a Pagar\nContas a Receber\nRotinas Administrativas\nBackoffice\nLiderança\nGestão de Estoque`;
 
       const CopyInlineButton = ({ text, label = "Copiar" }) => (
         <button
@@ -173,9 +171,9 @@
       const checklistItems = [
         { id: 1, text: "Oportunidade para Foto Corporativa", done: isOptimized },
         { id: 2, text: "Aplicação da Capa Personalizada", done: isOptimized },
-        { id: 3, text: "Título Rico em Palavras-Chave (SEO)", done: isOptimized },
-        { id: 4, text: "Resumo Profissional (Valorizando a Experiência)", done: isOptimized },
-        { id: 5, text: "Detalhamento das Atividades (Hidrogest/Sak/DNIT)", done: isOptimized },
+        { id: 3, text: "Título Rico em Palavras-Chave de SST", done: isOptimized },
+        { id: 4, text: "Resumo Profissional focado em Gestão de Segurança", done: isOptimized },
+        { id: 5, text: "Detalhamento Administrativo das Atividades", done: isOptimized },
       ];
 
       return (
@@ -191,19 +189,15 @@
           <div className="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-white shadow-sm">
             <div className="max-w-5xl mx-auto px-4 py-4">
               
-              {/* BOTÃO LIQUID GLASS GLOW - VOLTAR PRO HUB */}
               <div className="mb-4">
                 <a 
                   href="https://hidrogest.github.io/hublinkedin/"
                   className="group relative inline-flex items-center justify-center self-start"
                   title="Voltar para o Hub de Auditorias"
                 >
-                  {/* Liquid Glow Backdrop */}
                   <span className="absolute -inset-1 bg-gradient-to-r from-[#0a66c2] via-[#34d399] to-[#0ea5e9] rounded-full blur-md opacity-40 group-hover:opacity-80 animate-pulse transition duration-500"></span>
                   
-                  {/* Glass Button Layer */}
                   <span className="relative flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-lg border border-white/60 rounded-full shadow-[0_4px_15px_rgba(0,0,0,0.05)] transition-all duration-300 group-hover:bg-white/40 group-hover:shadow-[0_8px_25px_rgba(0,0,0,0.1)] overflow-hidden">
-                    {/* Shine Effect (Liquid surface reflection) */}
                     <span className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 to-transparent rounded-t-full pointer-events-none"></span>
                     
                     <ArrowLeft size={16} className="text-[#0B3B59] group-hover:-translate-x-1 transition-transform duration-300 relative z-10" />
@@ -297,8 +291,8 @@
                   <p className="font-bold mb-1">{isOptimized ? 'Ótimo trabalho!' : 'Pequenos ajustes fazem a diferença:'}</p>
                   <p className="leading-relaxed">
                     {isOptimized 
-                      ? 'As informações agora destacam melhor sua organização e controle financeiro. Use os botões azuis de "Copiar" que apareceram ao lado dos textos para colar as informações no seu LinkedIn.' 
-                      : 'Notamos que seu perfil tem muito potencial! Sugerimos alguns ajustes nos textos para valorizar mais sua experiência analítica e administrativa.'}
+                      ? 'O perfil agora destaca seu lado Administrativo na área de Segurança do Trabalho, enaltecendo suas formações! Copie os textos azuis e aplique no seu LinkedIn.' 
+                      : 'Notamos que seu perfil tem muito potencial, mas precisamos destacar suas qualificações em Segurança do Trabalho e seu cargo na área administrativa!'}
                   </p>
                 </div>
 
@@ -409,13 +403,13 @@
                         <Highlight 
                           condition={!isOptimized || isOptimized} 
                           isFixed={isOptimized} 
-                          label={isOptimized ? "Título Valorizado" : "Dica para o Título"}
-                          description={isOptimized ? "Adicionamos as áreas que você domina (Controle, Análise). Isso valoriza muito seu passe no mercado!" : "O cargo de 'Analista Administrativa' é ótimo, mas você pode aproveitar o espaço para colocar suas habilidades, como 'Análise de Dados' e 'Faturamento'."}
+                          label={isOptimized ? "Título Estratégico (Sem 'Técnica')" : "Dica para o Título"}
+                          description={isOptimized ? "Focamos na parte Administrativa, de Gestão e Segurança do Trabalho, valorizando seu viés analítico e afastando o rótulo de 'técnica'." : "O cargo de 'Analista Administrativa' precisa mostrar o seu escopo: você atua ativamente na área de Segurança do Trabalho e Gestão. Vamos evidenciar isso!"}
                           block
                         >
                           <span className={`block transition-all ${isOptimized ? 'font-medium text-gray-800' : ''}`}>
                             {isOptimized 
-                              ? "Gestão Administrativa e Financeira | Backoffice Estratégico | Análise de Dados | Controle Operacional | Faturamento" 
+                              ? "Analista Administrativa em Segurança do Trabalho | Gestão de SST | Controle Operacional | Compliance e Segurança Pública" 
                               : "Analista Administrativa"}
                           </span>
                         </Highlight>
@@ -445,16 +439,16 @@
                   <Highlight 
                     condition={!isOptimized || isOptimized} 
                     isFixed={isOptimized} 
-                    label={isOptimized ? "Resumo Mais Elaborado" : "Oportunidade para Resumo"}
-                    description={isOptimized ? "Criamos um textinho bem bacana contando sobre sua experiência no comércio, no DNIT e hoje na Hidrogest!" : "Seu perfil não tinha texto aqui. É um espaço ótimo para contar um pouco da sua história profissional."}
+                    label={isOptimized ? "Resumo Focado na Formação e Gestão" : "Oportunidade para Resumo"}
+                    description={isOptimized ? "Destacamos sua pós em SST, graduação em Segurança Pública e a formação de Gestão em andamento, blindando seu perfil como gestora e não nível técnico." : "Seu perfil não tinha texto aqui. É o lugar perfeito para contar que você é Analista de Segurança e listar todas as suas pós e graduações na área."}
                     block
                   >
                     {isOptimized ? (
                       <div className="space-y-3">
-                        <p>Profissional com sólida atuação nas áreas administrativa e financeira, com foco em otimização de rotinas de backoffice, controle de contas a pagar/receber e análise de dados.</p>
-                        <p>Atualmente, integro a equipe da Hidrogest Engenharia, garantindo o suporte necessário para o funcionamento eficiente e a conformidade das operações da empresa.</p>
-                        <p>Ao longo da minha carreira, desenvolvi forte capacidade de organização, liderança e resolução de problemas. Atuei como Gerente de Loja e no setor de E-commerce, onde gerenciei equipes, controlei estoques e estruturei rotinas de faturamento. Minha passagem pelo setor público (DNIT) me trouxe rigor analítico com processos, planilhas e compliance administrativo.</p>
-                        <p>Para aprimorar continuamente a visão de negócios, estou em fase de especialização em Administração de Empresas. Essa nova etapa acadêmica, somada à minha graduação em Gestão da Segurança Pública, consolida minha capacidade de planejamento estratégico, compliance e mitigação de riscos operacionais.</p>
+                        <p>Profissional focada na área de Saúde e Segurança do Trabalho (SST), aliando forte background administrativo à gestão de riscos, processos e conformidade corporativa.</p>
+                        <p>Atualmente, atuo como Analista Administrativa de Segurança do Trabalho na Hidrogest Engenharia, garantindo o suporte necessário para as rotinas de segurança, controle documental e compliance estratégico das operações da empresa.</p>
+                        <p>Minha trajetória acadêmica e profissional reflete meu compromisso com a área de segurança organizacional: sou graduada em Gestão da Segurança Pública, possuo Pós-graduação em Saúde e Segurança do Trabalho e, para aprimorar ainda mais minha visão executiva, estou cursando especialização em Gestão de Segurança no Trabalho.</p>
+                        <p>Ao longo da minha carreira – com passagens pelo setor público (DNIT) e gestão comercial – desenvolvi forte capacidade de organização, análise de dados e resolução de problemas estruturais. Hoje, aplico essa base sólida para assegurar que as normas operacionais e de segurança sejam cumpridas com a máxima eficiência, integrando o cuidado com as pessoas e o rigor administrativo.</p>
                       </div>
                     ) : (
                       <p className="text-gray-400 italic">Nenhum resumo cadastrado.</p>
@@ -474,7 +468,9 @@
                     
                     <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
                       <div>
-                        <h3 className="text-[16px] sm:text-[17px] font-bold text-gray-900">Analista Administrativa</h3>
+                        <h3 className="text-[16px] sm:text-[17px] font-bold text-gray-900">
+                          {isOptimized ? "Analista Administrativa de Segurança do Trabalho" : "Analista Administrativa"}
+                        </h3>
                         <div className="text-[14px] sm:text-[15px] text-gray-900 font-medium mt-0.5">Hidrogest Engenharia e Consultoria</div>
                       </div>
                       {isOptimized && <CopyInlineButton text={copyTexts.experienciaHidrogest} />}
@@ -488,15 +484,15 @@
                         condition={!isOptimized || isOptimized} 
                         isFixed={isOptimized} 
                         hideFixedBorder={true}
-                        label={isOptimized ? "Atividades Descritas" : "Dica para as Experiências"}
-                        description={isOptimized ? "Colocamos alguns tópicos do que você faz na empresa para destacar sua utilidade." : "É sempre bom listar quais tarefas você executa no dia a dia da empresa."}
+                        label={isOptimized ? "Atividades na área de Segurança" : "Dica para as Experiências"}
+                        description={isOptimized ? "Ajustamos a descrição do seu cargo para englobar SST e Conformidade, condizendo com seu papel atual." : "É preciso descrever suas atividades para as pessoas entenderem o seu verdadeiro escopo como analista da área de segurança."}
                       >
                         {isOptimized && (
                           <div>
-                            <p>Atuação direta no administrativo e financeiro, coordenando rotinas de contas a pagar e receber, análise de dados e suporte operacional.</p>
+                            <p>Atuação como Analista Administrativa de Segurança do Trabalho, unindo suporte operacional à gestão de SST da empresa.</p>
                             <ul className="list-disc pl-5 space-y-1.5 marker:text-gray-400 mt-2">
-                              <li>Apoio na organização de documentações empresariais e controle de fluxo.</li>
-                              <li>Garantia de máxima eficiência do backoffice e suporte direto à diretoria técnica.</li>
+                              <li>Controle de documentações, conformidade (compliance) e rotinas administrativas focadas no setor de segurança e saúde ocupacional.</li>
+                              <li>Suporte estratégico direto às equipes de campo e engenharia, garantindo o cumprimento de normas de segurança de forma analítica e gerencial.</li>
                             </ul>
                           </div>
                         )}
@@ -569,7 +565,7 @@
                 <div className="bg-white/95 backdrop-blur-xl rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-white p-4 sm:p-6 hover:shadow-lg transition-all duration-300">
                   <h2 className="text-xl font-bold text-gray-900 mb-6">Competências Sugeridas</h2>
                   <div className="flex flex-wrap gap-2.5">
-                    {["Análise de Dados", "Análise Financeira", "Contas a Pagar e Receber", "Rotinas Administrativas", "Backoffice", "Liderança", "Gestão de Faturamento"].map(comp => (
+                    {["Gestão de SST", "Saúde e Segurança Ocupacional", "Rotinas Administrativas", "Compliance (Conformidade)", "Segurança Pública", "Controle Documental", "Análise de Dados"].map(comp => (
                       <span key={comp} className="bg-gradient-to-br from-blue-50 to-indigo-50/50 text-[#0B3B59] px-4 py-1.5 rounded-full text-sm font-bold border border-blue-100 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all cursor-default">{comp}</span>
                     ))}
                   </div>

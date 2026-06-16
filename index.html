@@ -6,15 +6,15 @@
   <title>Auditoria de Perfil - Hidrogest (Mariane)</title>
   
   <script src="https://cdn.tailwindcss.com"></script>
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script crossorigin="anonymous" src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+  <script crossorigin="anonymous" src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.6/babel.min.js"></script>
 </head>
 <body class="bg-gradient-to-br from-[#f0f4f8] via-[#e8f0fe] to-[#f0f4f8] min-h-screen text-slate-800">
 
   <div id="root"></div>
 
-  <script type="text/babel">
+  <script type="text/babel" data-presets="react">
     const { useState, useEffect } = React;
 
     const AlertCircle = ({ size = 24, className = "" }) => <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>;
@@ -38,19 +38,16 @@
       const [showCopyModal, setShowCopyModal] = useState(false);
       const [toastMsg, setToastMsg] = useState("");
 
-      // FOTOS DA MARIANE
       const imgBefore = "https://drive.google.com/thumbnail?id=1To0II_tJNLy4F6bxqCrNOs_DodpEE0bk&sz=w800";
       const imgAfter = "https://drive.google.com/thumbnail?id=1GjTXqv5izlNJrwW32Ee4P-uid91neVpp&sz=w800";
       const imgAfterDownload = "https://drive.google.com/uc?export=download&id=1GjTXqv5izlNJrwW32Ee4P-uid91neVpp";
       
-      // CAPAS DA MARIANE
       const bgBefore = "https://drive.google.com/thumbnail?id=1f1H6_zwtaGyjKJRbExuXdLKOhG1aUIVl&sz=w1200";
       const bgAfter = "https://drive.google.com/thumbnail?id=1eUV_7OWURmJOGz8IjmbcK_EUKQ_UCMfu&sz=w1200"; 
       const bgAfterDownload = "https://drive.google.com/uc?export=download&id=1eUV_7OWURmJOGz8IjmbcK_EUKQ_UCMfu";
 
-      // LOGOS
       const logoHidrogest = "https://drive.google.com/thumbnail?id=1aWt-ZBZIvBdviJ3hoYVExMUoQlFEt15O&sz=w200";
-      const logoSak = "https://ui-avatars.com/api/?name=Sak+Modas&size=200&background=FF69B4&color=fff"; // Placeholder
+      const logoSak = "https://ui-avatars.com/api/?name=Sak+Modas&size=200&background=FF69B4&color=fff";
       const logoDnit = "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/DNIT.svg/1200px-DNIT.svg.png"; 
       
       const fallbackAvatar = "https://ui-avatars.com/api/?name=Mariane+Silveira&size=200&background=0a66c2&color=fff";
